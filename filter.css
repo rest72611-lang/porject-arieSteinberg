@@ -1,0 +1,225 @@
+/* =====================
+   RESET בסיסי
+===================== */
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #f4f7fb;
+    color: #333;
+}
+
+/* =====================
+   HEADER + NAV
+===================== */
+header {
+    background: linear-gradient(135deg, #4f46e5, #6366f1);
+    color: #fff;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+    font-size: 24px;
+}
+
+nav {
+    display: flex;
+    gap: 16px;
+}
+
+nav a {
+    color: #eef2ff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+/* =====================
+   MAIN LAYOUT
+===================== */
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #1f2937;
+}
+
+/* =====================
+   פילטרים – שני בוקסים
+===================== */
+#filtersLayout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+/* בוקס כללי */
+#timeFiltersBox,
+#amountFiltersBox {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 20px 22px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* כותרת בוקס */
+#timeFiltersBox h3 {
+    color: #2563eb;
+    margin-top: 0;
+}
+
+#amountFiltersBox h3 {
+    color: #16a34a;
+    margin-top: 0;
+}
+
+/* =====================
+   שדות טופס
+===================== */
+section div {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #374151;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    background: #fff;
+    font-size: 15px;
+
+    box-shadow:
+        inset 0 1px 2px rgba(0,0,0,0.05),
+        0 4px 10px rgba(0,0,0,0.06);
+
+    transition: all 0.25s ease;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #6366f1;
+    box-shadow:
+        0 0 0 3px rgba(99,102,241,0.25),
+        0 6px 16px rgba(0,0,0,0.08);
+}
+
+input:disabled,
+select:disabled {
+    background: #f3f4f6;
+    color: #9ca3af;
+}
+
+/* טקסט הסבר */
+p {
+    margin: 6px 0 0;
+    font-size: 13px;
+    color: #6b7280;
+}
+
+/* =====================
+   כפתורים
+===================== */
+button {
+    padding: 12px 20px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    margin-left: 10px;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+/* כפתור ראשי */
+button:first-child {
+    background: linear-gradient(135deg, #4f46e5, #6366f1);
+    color: #fff;
+    box-shadow: 0 8px 20px rgba(79,70,229,0.35);
+}
+
+button:first-child:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 12px 26px rgba(79,70,229,0.45);
+}
+
+/* כפתור משני */
+button:last-child {
+    background: #e5e7eb;
+    color: #374151;
+}
+
+button:last-child:hover {
+    background: #d1d5db;
+}
+
+/* =====================
+   טבלה
+===================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+thead {
+    background: #f1f5f9;
+}
+
+th, td {
+    padding: 14px;
+    text-align: center;
+}
+
+th {
+    font-weight: 700;
+    color: #374151;
+}
+
+tbody tr:nth-child(even) {
+    background: #f9fafb;
+}
+
+/* =====================
+   FOOTER
+===================== */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media (max-width: 900px) {
+    #filtersLayout {
+        grid-template-columns: 1fr;
+    }
+}

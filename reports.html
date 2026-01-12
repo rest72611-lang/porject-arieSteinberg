@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Expense Manager - Reports</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    
+    <link rel="stylesheet" href="reports.css">
+    <link rel="icon" type="image/png" href="img/2940637.png">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- jsPDF -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <script defer src="reports.js"></script>
+</head>
+<body>
+
+<header>
+    <h1>Expense Reports</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="filters.html">Filters</a>
+        <a href="reports.html" class="active">Reports</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<main class="reports-layout">
+
+    <section class="card">
+        <h2>Expenses by Category</h2>
+        <div class="chart-wrapper">
+            <canvas id="categoryPieChart"></canvas>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>Monthly Expenses</h2>
+        <div class="chart-wrapper">
+            <canvas id="monthlyBarChart"></canvas>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>Export Data</h2>
+        <div class="export-buttons">
+            <button id="exportPdfBtn">Export PDF</button>
+            <button id="exportCsvBtn">Export CSV</button>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <small>© Expense Management System</small>
+</footer>
+
+</body>
+</html>
